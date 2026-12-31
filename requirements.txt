@@ -1,0 +1,6 @@
+uiautomator2
+numpy
+opencv-python
+pillow
+muti-scrcpy-client==0.9.0
+PySide6
